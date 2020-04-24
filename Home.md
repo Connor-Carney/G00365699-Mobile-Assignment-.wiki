@@ -3,7 +3,7 @@ Welcome to the G00365699-Mobile-Assignment- wiki!
 Student ID: G00365699
 Connor Carney
 
-~~Wiki~~
+Wiki
 The app that I have created is an app that gives a basic rundown of Dungeons and Dragons. The app is made using tabbed pages and the information is gathered from the D&D API.
 
 The home tab contains my descriptions of a basic description of what D&D is, the uses of dice within the game and what a character sheet is.
